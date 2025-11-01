@@ -1,0 +1,14 @@
+Metric,Value
+Average waiting time for a customer,0.50 min
+Probability that a customer has to wait,0.167 (16.7%)
+Fraction of idle time of server,0.367 (36.7%)
+Average service time,3.17 min
+Average time between arrivals,5.20 min
+Average waiting time of those who wait,3.00 min
+Average time customer spends in system,3.67 min
+,
+Total run time,30 min
+Customers who had to wait,1
+Total waiting time,3 min
+Total idle time,11 min
+Total service time,19 min
